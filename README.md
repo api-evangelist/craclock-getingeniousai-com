@@ -72,11 +72,13 @@ CRAClock (Ingenious AI) provides a real‑time compliance clock for software ven
 
 Everything profiled for CRAClock (Ingenious AI) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/craclock-getingeniousai-com/](https://apis.io/providers/craclock-getingeniousai-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (5)
 
 - [CRAClock (Ingenious AI) Keys API](https://apis.io/apis/craclock-getingeniousai-com/craclock-getingeniousai-com-keys-api/) — The Keys API from CRAClock (Ingenious AI) — 2 operation(s) for keys.
 - [CRAClock (Ingenious AI) Products API](https://apis.io/apis/craclock-getingeniousai-com/craclock-getingeniousai-com-products-api/) — The Products API from CRAClock (Ingenious AI) — 5 operation(s) for products.
 - [CRAClock (Ingenious AI) Usage API](https://apis.io/apis/craclock-getingeniousai-com/craclock-getingeniousai-com-usage-api/) — The Usage API from CRAClock (Ingenious AI) — 2 operation(s) for usage.
+- [ADMT API](https://apis.io/apis/craclock-getingeniousai-com/admt-getingeniousai-com-api/) — Automated decision-making notice kit API.
+- [AgentBlock API](https://apis.io/apis/craclock-getingeniousai-com/agentblock-getingeniousai-com-api/) — AgentBlock API.
 
 ### Published properties
 
@@ -118,18 +120,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.3** — developing · rubric 0.27.0 · scored 2026-11-18
+**Kin Score 46.1** — developing · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 76.8 |
 | Contract quality | 40.4 |
-| Contract governance | 65.5 |
-| Operational transparency | 18.4 |
-| Developer ergonomics | 33.3 |
-| Access clarity | 52.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 39.8 |
+| Access clarity | 42.1 |
 
-**Agent readiness 27.3** — agent-aware
+**Agent readiness 30.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -143,7 +145,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
